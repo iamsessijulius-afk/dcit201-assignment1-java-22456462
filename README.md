@@ -2,7 +2,7 @@
 
 - **Name:** Julius Epiphane Sessi
 - **Student ID:** 22456462
-- **Repository:** https://github.com/YOUR_GITHUB_USERNAME/dcit201-assignment1-java-22456462
+- **Repository:** https://github.com/iamsessijulius-afk/dcit201-assignment1-java-22456462
 
 ## How to run
 
